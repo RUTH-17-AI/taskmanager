@@ -9,3 +9,6 @@ connectDB().then(() => {
     console.log(`Server running on http://localhost:${PORT}`);
   });
 });
+app.use(cors({
+  origin: 'https://taskmanager281.netlify.app/' // Replace with your actual Netlify URL
+}));
