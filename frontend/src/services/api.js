@@ -1,4 +1,4 @@
-const BASE_URL = process.env.REACT_APP_API_URL || "/tasks";
+const BASE_URL ="https://taskmanager-backend-it9p.onrender.com"
 
 const handleResponse = async (res) => {
   const data = await res.json();
