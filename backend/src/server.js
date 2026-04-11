@@ -11,5 +11,7 @@ connectDB().then(() => {
   });
 });
 app.use(cors({
-  origin: 'https://taskmanager281.netlify.app/' // Replace with your actual Netlify URL
+  origin: 'https://taskmanager281.netlify.app',
+  methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE'],
+  credentials: true
 }));
